@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="display2()">promise2</button>
+    <script>
+        function display2(){
+            // let num = +prompt("Enter The num : ")
+            let num = +prompt("Enter The num :");
+            new Promise((resolve,reject)=>{
+                if(num === 0){
+                    resolve("promise resolved..")
+                }
+                else{
+                    reject("Promise rejected")
+                }
+
+            }).then((success)=>{
+                console.log("promise status : ",success)
+            }).catch((fail)=>{
+                console.log("promise stauts : ",fail);
+                
+            })
+
+        }
+    </script>
+</body>
+</html>

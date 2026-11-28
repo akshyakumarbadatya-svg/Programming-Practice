@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setTimeOut</title>
+</head>
+
+<!-- css part -->
+<style>
+    .wrap{
+        width: 100%;
+        height: 100vh;
+        border: 3px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2px;    
+    }
+img{
+    width: 400px;
+    visibility: visible;
+}
+button{
+    width: 200px;
+    border-radius: 100px;
+}
+button:hover{
+    transform: scale(1.1);
+    color: brown;
+    background-color: chocolate;
+    border-radius: 20px;
+    width: 200px;
+}
+
+</style>
+
+<div class="wrap">
+    <button onclick="display()">Show</button>
+    <img src="https://images.pexels.com/photos/11167235/pexels-photo-11167235.jpeg" alt="loading.." srcset="" id="imgEle">
+</div>
+
+<body>
+
+
+    <script>
+    function display(){
+        let imgEle = document.querySelector("#imgEle")
+        setTimeout(() =>{
+            imgEle.style.visibility = "hidden"
+        },1000)
+    }
+        
+    </script>
+    
+</body>
+</html>

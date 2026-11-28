@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoEle</title>
+</head>
+<body>
+    <video src="https://www.pexels.com/download/video/37571719/" width="400px" muted loop id="VdoEle" onmouseenter="Play()" onmouseleave="Pause()" ></video>
+
+    <script>
+        let vdoEle = document.querySelector("#VdoEle")
+        function Play() {
+            VdoEle.play()
+        }
+        function Pause() {
+            vdoEle.pause()
+        }
+    </script>
+
+    <hr>
+    <input type="text" id="inpEle" onkeydown="display()" onkeyup="(getData())">
+
+    <script>
+        let inpEle = document.querySelector("#inpEle")
+        function display() {
+            // console.log(inpEle.value)
+            // alert("You pressed a key")
+        }
+        function getData() {
+            // console.log(inpEle.value)
+            let updatedStr = inpEle.value.toUpperCase()
+            console.log(updatedStr)
+            // changing the value to uppercase in the input field
+            inpEle.value = updatedStr
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eventHandler</title>
+</head>
+<body>
+        <!-- Event Handler -->
+    <h1 id="headEle" onclick="showEle()">My name </h1>
+    <script>
+     function showEle(){
+        let headEle = document.querySelector("#headEle")
+    headEle.textContent = "i am akshya "
+    console.log(headEle.innerHTML)
+    }
+    </script>
+
+         <!-- Event Listener -->
+    <hr>
+    <h1 id="headEle2">Rohit</h1>
+    <script>
+    let headEle2 = document.querySelector("#headEle2")
+    headEle2.addEventListener("dblclick",()=>{
+        headEle2.textContent = "Ramesh is a Good boy"
+    })
+</script>
+<hr>
+    <h1 id="headEle3">Helpful Lesson</h1>
+
+    <script>
+        let headEle3 = document.querySelector("#headEle3")
+        headEle3.addEventListener("click",function (){
+            res = headEle3.innerHTML = "Nothing in this world can destroy you more than your own thoughts your mind can be your biggest enemy or your greatest weapon if you you don't know how to use your mind you will lose ,Your thoughts create your reality the most successful people have one thing in common and they all have this delusional self belief everyone in the world can tell them that they cannot make it but they do make it because of their thoughts they believe that they can make anything happen."
+            // res.style.color="green"
+            console.log(res)
+        
+        })
+    </script>
+    <hr>
+    <h1 id="headEle4">Mouse Enter</h1>
+    <video src="https://www.pexels.com/download/video/7236493/" width="400px"></video>
+    <script>
+        let headEle4 = document.querySelector("#headEle4")
+        headEle4.addEventListener("mouseenter",function(){
+            headEle4.textContent = "Entered"
+        
+        })
+    </script>
+    
+</body>
+</html>
