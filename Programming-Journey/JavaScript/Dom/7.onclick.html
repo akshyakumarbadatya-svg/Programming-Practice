@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event handling</title>
+</head>
+<body>
+    <h1 id="headEle" onclick="changeContent()" ondblclick="changeContent2()">Hello Wlc</h1>
+    <script>
+         
+            let headEle = document.querySelector("#headEle")
+            let changeContent = function(){
+
+                headEle.textContent = "Welcome to Dom"
+
+            }
+            function changeContent2(){
+                headEle.textContent = "Welcome to Event Handling"
+            }
+
+    
+    </script>
+    <hr>
+    
+</body>
+</html>

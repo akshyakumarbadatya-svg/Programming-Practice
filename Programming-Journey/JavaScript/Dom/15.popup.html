@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    
+    <h1 style="text-transform: capitalize;">Hello Pyspiders</h1>
+    <button onclick="show()">Show</button>
+    <button onclick="AddData()">Add</button>
+    <button onclick="removeDate()">Removedata</button>
+    <script>
+      function show(){
+        alert("welcome to pyspiders".toUpperCase())
+      }
+      function AddData(){
+        userResponse=confirm("Click here to add the data")
+        userName=prompt("Enter user name".toUpperCase())
+        Age = +prompt("Enter YOur age : ".toUpperCase())
+        if (userResponse){
+          localStorage.setItem("Username",userName)
+          localStorage.setItem("Age",Age)
+          alert(" Your data has sucessfully recorded !")
+        }else{
+          console.log("Data Not Added")
+        }
+      }
+     function  removeDate(){
+      let userResponse2= confirm("Do you want to remove the data")
+      if (userResponse2){
+        localStorage.removeItem("Username")
+        localStorage.removeItem("Age")
+        alert("data removed".toUpperCase());
+
+      }else{
+        console.log("data not removed")
+      }
+     }
+    </script>
+    <hr>
+    <button onclick="display()">Display</button>
+    <script>
+      function display(){
+        let data = prompt("Enter the name :")
+        console.log(data,typeof data)
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onChange</title>
+</head>
+<body>
+    <strong>Select The Domain</strong>
+    <select name="" id="selEles" onchange="getSelectedDomain()">
+        <option value="" hidden> ---Choose Domain---</option>
+        <option value="Python full Stack "> Python full Stack </option>
+        <option value="Data Science"> Data Science</option>
+        <option value="Testing"> Testing</option>
+    </select>
+    <h1>selected Domain : <strong id="resEle"></strong></h1>
+    <br><br>
+    <script>
+        function getSelectedDomain(){
+            let fetchEle = document.querySelector("#selEles")
+            let resEle = document.querySelector("#resEle")
+            console.log(fetchEle.value)
+            resEle.textContent   = fetchEle.value
+             
+        
+
+        }
+        
+    </script>
+
+    <hr><hr>
+    <form action="" onsubmit="getUserData(event)">
+        <fieldset>
+            <input type="text" name="login" placeholder="Username">
+            <input type="password" name="login" id="" placeholder="Password">
+            <button type="submit">submit</button>
+        </fieldset>
+    </form>
+    <script>
+        let getUserData = (event) =>{
+            event.preventDefault()
+            let alldata = document.getElementsByName("login")
+            // console.log(alldata[0].values)
+            for (let i = 0; i < alldata.length; i++){
+                console.log(`${alldata[i].value}`);
+                
+            }
+        }
+    </script>
+    
+</body>
+</html>

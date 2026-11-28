@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Change Img Src</title>
+  </head>
+  <style>
+    div.main {
+      text-align: center;
+      button {
+        background-color: rgb(171, 98, 38);
+        margin: 10px;
+        border-radius: 40px;
+        transition: 1s ease-in-out infinite;
+        color: white;
+      }
+      button:hover {
+        transform: scale(1.1);
+      }
+    }
+  </style>
+  <div class="main">
+    <img src="C:\Users\akshy\js\kk2.jpeg" alt="" srcset="" id="ImgEle" />
+    <br />
+    <br />
+    <button onclick="Change()">Change</button>
+    <button onclick="Previous()">Previous</button>
+    <button onclick="Next()">Next</button>
+  </div>
+
+  <script>
+    let Change = () => {
+      Ele = document.getElementById("ImgEle");
+
+      Ele.src = "kk.jpeg";
+    };
+    let Previous = () => {
+      Ele = document.getElementById("ImgEle");
+
+      Ele.src = "kk2.jpeg";
+    };
+    let Next = () => {
+      Ele = document.getElementById("ImgEle");
+
+      Ele.src = "thumbnail al.jpeg";
+    };
+  </script>
+
+  <body></body>
+</html>

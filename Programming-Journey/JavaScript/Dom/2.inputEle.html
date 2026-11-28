@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Elements</title>
+</head>
+<body>
+    <input type="text" id="" placeholder="Enter Username" class="InpField"><br> <br>
+    <input type="password" placeholder="Enter Password" class="InpField"><br> <br>
+    <input type="email" placeholder="Enter your gmail" class="InpField"><br><br>
+    <button onclick="getUserData()">Login</button>
+
+    <script>
+        let getUserData = () =>{
+            let InpFields = document.getElementsByClassName("InpField")
+
+            // console.log(inpFields.value)
+
+            for (let i= 0; i < InpFields.length; i++){
+                console.log(InpFields[i].value)
+                alert("login sucessfully".toLowerCase())
+            }
+        } 
+    </script>
+</body>
+</html>

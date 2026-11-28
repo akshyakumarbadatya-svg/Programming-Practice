@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>placeholder</title>
+</head>
+<body>
+    <style> 
+        input[type="text"], input[type="password"] {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 200px;
+            background-color: #3d2121;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            
+        }
+        fieldset {
+            border: 1px solid #ca3636;
+            padding: 20px;
+            width: 250px;
+            
+        }
+        form {
+            margin: 20px;
+            background-color: aqua;
+        }
+        form:hover {
+            background-color: #f2f2f2;
+        }
+    </style>
+    <form action="">
+        <fieldset>
+            <label for="username">Enter the username</label>
+            <input type="text" name="" id="inpEle" oninput="getUsername()" onfocus="showPlaceholder1()" onblur="removePlaceholder()">
+            <br><br>
+            <label for="">Password :</label>
+            <input type="password" name="" id="passEle" oninput="getPassword()" onfocus="showPlaceholder2()" onblur="removePlaceholder()">
+
+        </fieldset>
+    </form>
+    <script>
+        let userEle = document.querySelector("#inpEle")
+        let passEle = document.querySelector("#passEle")
+        function getUsername() {
+            console.log(`Username : ${userEle.value.toUpperCase()}`)
+            userEle.value = userEle.value.toUpperCase() 
+        }
+        function getPassword() {
+            console.log(`Password : ${passEle.value.toUpperCase()}`)
+            passEle.value = passEle.value.toUpperCase()
+        }
+        function showPlaceholder1() {
+            userEle.setAttribute("placeholder", "Enter your username")
+        }
+        function showPlaceholder2() {
+            passEle.setAttribute("placeholder", "Enter your password")
+        }
+        function removePlaceholder() {
+            userEle.removeAttribute("placeholder")
+            passEle.removeAttribute("placeholder")
+        }
+    </script>
+    
+</body>
+</html>

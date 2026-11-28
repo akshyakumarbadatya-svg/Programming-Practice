@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    h1{
+      text-transform: capitalize;
+      text-align: center;
+    }
+  </style>
+  <body>
+    <h1 onclick="change()" id="headELe">Welcome to pyspiders </h1>
+     <script>
+        function change(){
+          // fetching the element with the help of document.getElement
+          let headELe=document.getElementById("headELe")
+
+          console.log(headELe)
+
+          console.log(headELe.textContent.toUpperCase())
+
+          headELe.style.color = "orange" 
+          
+          //changing the content
+          headELe.textContent="Welcome to Jspiders | BTM"
+
+        }
+    </script>
+    <hr>
+    <input type="text" name="" id="inpEle" placeholder="Enter user name">
+    <button onclick="getUserData()">Get Data</button>
+    <script>
+      function getUserData(){
+        let username=document.getElementById("inpEle")
+        let inpType=username.value
+        console.log(`Welcome Dear ${username.value}!`)
+        console.log(`The dataType of the ${username.value} is ${typeof inpType}`.toLowerCase())
+      }
+      </script>
+      <hr>
+      <input type="text" name="" id="InputEle" placeholder="Username">
+      <!-- <textarea name="" id="InputEle" placeholder="Uy"></textarea> -->
+      <button onclick="NewData()">New Data</button>
+      <h1>Welcome <strong id="ResEle"></strong></h1>
+      <script>
+        function NewData(){
+          // Fetching the input Element
+          let UserData=document.getElementById("InputEle")
+
+          // 
+          let result=document.getElementById("ResEle")
+
+          let Udata=UserData.value
+
+          result.textContent=Udata
+        }
+      </script>
+  </body>
+</html>

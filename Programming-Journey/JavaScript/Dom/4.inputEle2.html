@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InputEle2</title>
+</head>
+<style>
+    strong{
+        color: black;
+        font-family: sans-serif;
+        text-transform: capitalize;
+    }
+</style>
+<body>
+    <strong>select The skills</strong>
+    <input type="checkbox" name="skills" id="" value="Web Tech" ><label for="">Web_tech</label>
+    <input type="checkbox" name="skills" id="" value="Python" ><label for="">Python</label>
+    <input type="checkbox" name="skills" id="" value="Oracle SQL" ><label for="" >Oracle SQL</label>
+    <input type="checkbox" name="skills" id="" value="ReactJS" ><label for="">ReactJS</label>
+    <br><br>
+    <button onclick="ShowSkill()">Skills</button>
+    <h1>Selected Skills:<strong id="strongEle"></strong></h1>
+    <script>
+        skillArr=[]
+        let ShowSkill = () => {
+            all_skill = document.getElementsByName("skills")
+            let strongEle =document.getElementsById("strongEle")
+            for (let i = 0; i < all_skill.length; i++)  {
+            if (all_skill[i].checked)  {
+            console.log(all_skill[i].value)
+            skillArr.push(all_skill[i].value)
+            }
+        }
+            console.log(skillArr.join(","))
+
+            let resEle = skillArr.join(",")
+            // add 
+            strongEle.textContent = resEle
+        }
+    </script>    
+</body>
+</html>
