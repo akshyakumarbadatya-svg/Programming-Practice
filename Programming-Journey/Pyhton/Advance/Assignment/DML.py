@@ -54,3 +54,6 @@ for i in retrieved_data:
 # databases = cursor_obj.fetchall()
 # for i in databases:
 #         print(i)
+cursor_obj.close()
+connection_obj.close()
+print(datetime.datetime.now(), "Connection Closed Sucessfully ✅")
