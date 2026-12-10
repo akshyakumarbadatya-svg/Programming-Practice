@@ -109,16 +109,26 @@
 
 
 
-num = int(input("Enter a num : "))
-mid = num//2
-value = 1
-length = len(str(num))
-for row in range(num):
-    for col in range(num):
-        if row ==num-1 or row == 0 or row == mid or col ==mid or col == 0 or col == num-1:
-            print(str(value).zfill(len(str(value))),end=" ")
-            value +=1
-        else:
-            print(" ",end=" ")
-    print()
- 
+# num = int(input("Enter a num : "))
+# mid = num//2
+# value = 1
+# length = len(str(num))
+# for row in range(num):
+#     for col in range(num):
+#         if row ==num-1 or row == 0 or col == 0  or row + col == num-1 or row == col or row + col == num-1:
+#             print("*",end=" ")
+#             # value +=1
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+#!Enter a num : 4
+#       * 
+#     * * * 
+#   * * * * * 
+# * * * * * * * 
+# rows = int(input("Enter number of rows: "))
+
+# for i in range(1,rows+1):
+#     print("  " * (rows - i) + "* " * (2 * i - 1))
+    
